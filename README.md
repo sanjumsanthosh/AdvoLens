@@ -86,8 +86,8 @@ AdvoLens transforms civic issue reporting through:
 
 - **GitHub Repository:** [Link]
 - **Live Demo:** [Coming Soon]
-- **Project Documentation:** [docs/](./docs/)
-- **API Documentation:** [docs/api.md](./docs/api.md)
+- **Project Documentation:** [docs/FEATURES_SUMMARY.md](./docs/FEATURES_SUMMARY.md)
+- **API Surface Overview:** [docs/FEATURES_SUMMARY.md#7-core-api-areas-high-level](./docs/FEATURES_SUMMARY.md#7-core-api-areas-high-level)
 
 ## 📝 License
 
